@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class A013_EndOFAnotherString {
+	public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        // Input first string
+        System.out.print("Enter the first string: ");
+        String str1 = scanner.nextLine();
+
+        // Input second string
+        System.out.print("Enter the string to concatenate: ");
+        String str2 = scanner.nextLine();
+
+        // Concatenate str2 at the end of str1
+        String result = str1 + str2;
+
+        // Output the result
+        System.out.println("Concatenated string: " + result);
+
+        scanner.close();
+    }
+}

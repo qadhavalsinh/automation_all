@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;newproject_tops&apos; to &apos;newproject_learning&apos;&#x0D;&#x0A;- Original project: &apos;newproject_tops&apos;&#x0D;&#x0A;- Original element: &apos;newproject_tops/src/newproject_tops&apos;&#x0D;&#x0A;- Renamed element: &apos;newproject_tops/src/newproject_learning&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;newproject_tops&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;newproject_tops" name="newproject_learning" qualified="false" references="true" stamp="1749809780943" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,22 @@
+
+public class A016_CreateThread {
+    public void run() {
+        for (int i = 1; i <= 5; i++) {
+            System.out.println("Thread running: Count " + i);
+            try {
+                Thread.sleep(500); // Sleep for 500 milliseconds
+            } catch (InterruptedException e) {
+                System.out.println("Thread interrupted");
+                // Restore interrupted status
+                Thread.currentThread().interrupt();
+            }
+        }
+    }
+    public static void main(String[] args) {
+        Public thread = new MyThread();
+        thread.start();
+
+        System.out.println("Main thread finished.");
+    }
+}
+

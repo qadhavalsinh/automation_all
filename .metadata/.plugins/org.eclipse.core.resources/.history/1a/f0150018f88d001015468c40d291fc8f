@@ -1,0 +1,19 @@
+
+public class A016_CreateThread {
+    public static void main(String[] args) {
+        // Create an instance of the Runnable class
+        Pubic void runnable = new MyRunnable();
+
+        // Pass the Runnable instance to a Thread object
+        Thread thread = new Thread(runnable);
+
+        // Start the thread
+        thread.start();
+
+        // Main thread continues executing
+        System.out.println("Main thread finished.");
+    }
+}
+}
+
+

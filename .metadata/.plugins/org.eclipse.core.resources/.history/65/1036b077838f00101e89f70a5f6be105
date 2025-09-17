@@ -1,0 +1,15 @@
+package D_TestNG;
+
+import static org.testng.Assert.assertTrue;
+
+import org.testng.annotations.Test;
+
+public class P004_Dependency {
+
+	@Test(priority = 1)
+	public void createAccount() {
+		System.out.println("create account");
+	}
+
+	
+}
