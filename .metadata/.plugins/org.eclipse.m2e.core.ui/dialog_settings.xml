@@ -27,8 +27,8 @@
 	</section>
 	<section name="Maven2ProjectWizardArchifactPage">
 		<list key="package">
-			<item value="D_TestNG"/>
 			<item value="com"/>
+			<item value="D_TestNG"/>
 			<item value="JUnit"/>
 			<item value="Selenium"/>
 		</list>
